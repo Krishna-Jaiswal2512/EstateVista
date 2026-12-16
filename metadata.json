@@ -1,0 +1,6 @@
+{
+  "name": "EstateVista",
+  "description": "Find a Place. Build Your Future. Premium residential and commercial real estate advisory across Mumbai, Thane, Navi Mumbai, Pune, and Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
